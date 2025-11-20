@@ -19,27 +19,40 @@ VIII. Post Your Feedback Here
 
 # I. INTRODUCTION AND DISCLAIMERS 
 
-I came up with the idea of using a pair of stereo Bluetooth conduction speakers as synchronized vibrotactile devices as part of a project for a friend who was looking for a way to use electronics to continuously reproduce the therapeutic vibrations from a tuning fork.  It then occurred to me that conduction speakers could be used to reproduce any type of buzz pattern.  Using two synchronized stereo vibrators might provide additional benefits compared to single point vibrators like the Beech Band.  
+I came up with the idea of using a pair of stereo Bluetooth conduction speakers as synchronized vibrotactile devices as part of a project for a friend who was looking for a way to use electronics to continuously reproduce the therapeutic vibrations from a tuning fork.  It then occurred to me that conduction speakers could be used to reproduce any type of buzz pattern.  Using two synchronized stereo vibrators might provide additional benefits compared to single point vibrators like the Beech Band. 
+
+![L1 idea](https://github.com/user-attachments/assets/983d5cc9-09e9-49e7-beb1-a7e809e0a894)
+
 
 While I have tinkered a bit with conduction speakers for this project, I have not yet seriously experimented with various patterns to use as therapy for my own PD.  I am very happy with the results from my 8-channel Blue Buzzah vibrotactile gloves (and Blue Buzzah vibrotactile shoes), and I have not been further motivated to develop this additional 2-channel buzzer idea.  So, while I can confirm that the conduction speakers described below can actually reproduce synchronized stereo buzz patterns, I can’t personally say whether this type of single/double buzzer intervention is effective for PD.  
 
 Perhaps someone here might be interested in developing the idea further?
 
-IMPORTANT: Please read the cautionary safety notes below in section IV before trying a conduction speaker as a vibrotactile device.  
+IMPORTANT: Please read the cautionary safety notes below in section IV before trying a conduction speaker as a vibrotactile device. 
+
 
 
 # II. HOW IT WORKS 
-A typical Bluetooth music speaker is designed to move a speaker cone in air to produce sound waves as shown in the top right diagram.  A Bluetooth conduction speaker is the same, except it is designed to move a button surface instead of a cone.  The button must then be put in contact with a resonant external object (like a window) which can then move air in place of the cone.  (See:  https://www.youtube.com/shorts/4mK91RBIkRw )  Conduction speakers set at low volume for safety may be used in the same manner to transmit vibrations to thick fleshy areas of skin to emulate a Beech Band, metronome watch, or tuning fork.   
+A typical Bluetooth music speaker is designed to move a speaker cone in air to produce sound waves as shown in the top right diagram.  A Bluetooth conduction speaker is the same, except it is designed to move a button surface instead of a cone.  The button must then be put in contact with a resonant external object (like a window) which can then move air in place of the cone.  (See:  https://www.youtube.com/shorts/4mK91RBIkRw )  
+
+![2 works L](https://github.com/user-attachments/assets/9d0b551f-ae59-4e64-b209-aed61ea18bbe)
+
+Conduction speakers set at low volume for safety may be used in the same manner to transmit vibrations to thick fleshy areas of skin to emulate a Beech Band, metronome watch, or tuning fork. 
 
 # III. THE SETUP 
 1.  Use ChatGPT to create a WAV file of the vibration pattern you want to try out.  Unfortunately, ChatGPT cannot make MP3’s which are more compact than WAV’s.  See Section VII for example prompts to submit to ChatGPT to make your WAV files.
 
 2.  Use your phone and some app that allows you to import user wav files to loop-play your WAV file through your Bluetooth conduction speakers, just like you might play any song file. I use an app called Anytune because this app allows me to also adjust file playback speed and frequency independently while the file is playing, eliminating the need for having to make a new file on ChatGPT every time I want to audition different playback speeds and frequencies.  I have the pro paid version of Anytune, but I think the free version does everything needed here. 
 
+![3 anytune L](https://github.com/user-attachments/assets/888d4764-1ca0-4566-8670-fe3aef080a90)
+
+
+
 3.  Affix the speaker to the part of your body you want to vibrate.  Avoid head, brain, eyes, ears, and heart/chest.  Use low volume setting.  I used either athletic tape or elastic ankle wrap to affix the speaker.  They can also be held in place against an ankle by a sock.
 
 
 # IV. EXERCISE CAUTION 
+
 
 Note that I am not a doctor and only have a layman’s understanding of medical issues surrounding vibrotactile therapy.  The notes below are my own common sense bits of advice for myself, and are not meant as safe informed advice for others.
 
@@ -66,12 +79,17 @@ In conclusion, while conduction speakers can reproduce an infinite number of pat
 
 The vibrating button on a PocketTunes conduction speaker is nearly 1 inch in diameter.  (See bottom right diagram.)  Vibrating buttons of this size create large diffuse areas of vibration sensation when placed on the wrist or finger.  I made a cylindrical 3D-printed isolation shell that enabled me to use a 5.1 mm button with a PocketTunes speaker as shown in the diagram.  The resulting vibrational sensation was identical to the small buzzers we use in our Blue Buzzah.  The amplitude was much smaller, and more importantly, the vibration sensation was much more localized.  
 
-According to Dr. Tass, the localization of vibrational sensation is very important in vibration gloves.  I have no idea whether the same is true with single buzzer devices like the Beech Band.  
+According to Dr. Tass, the localization of vibrational sensation is very important in vibration gloves.  I have no idea whether the same is true with single buzzer devices like the Beech Band. 
+
+![4 sizes L](https://github.com/user-attachments/assets/5acc98cb-67bf-4de6-960e-76f3f078235a)
+
 
 
 # VI. WHICH BRAND IS BEST? 
 
 I experimented with five brands on Amazon and settled on PocketTunes as my best alternative.
+
+![5 pockettunes L](https://github.com/user-attachments/assets/6af8e6df-5d96-4548-9c75-c5177535119a)
 
 Pros for PocketTunes:
 1. At 35 grams per speaker, these were the lightest/smallest I could find.  As a comparison, another brand I purchased (the Okjew) was much heavier at 75 g.  My beefy Apple Watch Ultra II weighs 72 g with band. 
