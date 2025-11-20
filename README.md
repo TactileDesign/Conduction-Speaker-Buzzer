@@ -194,7 +194,7 @@ Each sequence should be made up of 12 sine wave pulses followed by a rest period
 Each sine wave pulse should have a frequency of 250 Hz.
 Each of the twelve pulses should have an ON TIME equal to 100 ms followed by an OFF TIME of 67 ms.
 You should use a random number generator to decide whether each sine wave pulse will be written to the left or right channel.  
-When you write a pulse to one channel, you should leave the alternate channel blank for the entire 167 ms pulse ON+OFF period.” _ 
+When you write a pulse to one channel, you should leave the alternate channel blank for the entire 167 ms pulse ON+OFF period.”_
 
 And here is that same prompt that employs randomized frequency:
 
@@ -206,7 +206,7 @@ Each sequence should be made up of 12 sine wave pulses followed by a rest period
 Each sine wave pulse should have a frequency chosen using a random number generator between F_LOW = 180 Hz and F_HIGH = 280 Hz.
 Each of the twelve pulses should have an ON TIME equal to 100 ms followed by an OFF TIME of 67 ms.
 You should use a second random number generator to decide whether each sine wave pulse will be written to the left or right channel.  
-When you write a pulse to one channel, you should leave the alternate channel blank for the entire 167 ms pulse ON+OFF period.” _
+When you write a pulse to one channel, you should leave the alternate channel blank for the entire 167 ms pulse ON+OFF period.”_
 
 
 # VII f. USE CHATGPT TO MAKE YOUR OWN TYPE OF WAV FILE
